@@ -27,6 +27,8 @@ Week 1/
 
 Expected input files in `Data/`: `Listings.csv`, `Reviews.csv`, `Listings_data_dictionary.csv`, `Reviews_data_dictionary.csv` (the dictionaries were renamed without the "(1)" suffix). The original files are never modified; all work is done on copies.
 
+**Data access:** the data files are too large to be pushed to GitHub. The complete project folder, including the data, is available on Google Drive: [Week 1 - Google Drive](https://drive.google.com/drive/folders/1a4g_w--1h3O3d1UcV3-S5WE3pQOfQYBA). Download the files and place them in `Data/` before running the notebooks.
+
 ## 3. Tools and setup
 
 Python, pandas, NumPy, scikit-learn, LightGBM, XGBoost, Matplotlib, seaborn, Jupyter. No spreadsheet software was used (no-Excel policy).
